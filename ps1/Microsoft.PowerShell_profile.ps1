@@ -82,3 +82,6 @@ Set-PSReadLineKeyHandler -Chord Ctrl+x,Ctrl+x -ScriptBlock { __pr_inline }
 # 	$eventArgs.StopSearch = $True;
 # }
 
+
+# mise: per-directory tool/JDK switching
+(&mise activate pwsh) | Out-String | Invoke-Expression
